@@ -1,14 +1,14 @@
 Current master version:
-* 1.Alpha-2
+* 1.Beta-1
 
 Current commit version:
-* 1.Beta-1
+* 1.Beta-2
 
 All versions:
 * 1.Alpha-1
-
-Initial version
-
+> Initial
 * 1.Alpha-2
-
-Add quit button and first screen
+> Add quit button, first screen, and next and back buttons
+* 1.Beta-1
+> Clean up code, move screen functions to the renamed "screens.py" file
+* 1.Beta-2
