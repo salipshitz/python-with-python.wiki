@@ -1,8 +1,8 @@
 Current master version:
-* 1.Beta-2
+* 1.0.1
 
 Current commit version:
-* 1.0.1
+* 1.0.2
 
 Existing versions:
 * 1.Alpha-1
